@@ -485,6 +485,17 @@ footer p {
 
 }
 
+/**** media query 300px styling ****/
+
+@media only screen and (min-width: 300px) {
+
+    footer {
+        background: url(catering-final-images//radish-psd-final-1200x1000.jpg) no-repeat;
+        padding-bottom: 350px;
+    }
+
+}
+
 /**** media query 600px styling ****/
 
 @media only screen and (min-width: 600px) {
