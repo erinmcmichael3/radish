@@ -154,7 +154,7 @@ p {
 #nav-menu {
     position: absolute;
     top: 100px;
-    right: 0;
+    right: -45px;
     background:#f0f0f0;
 }
 
