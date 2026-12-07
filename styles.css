@@ -129,6 +129,7 @@ p {
 #nav-title {
     padding-top: 10px;
     padding-bottom: 25px;
+	margin-top: 20px;
     position: relative;
     display: flex;
     flex-wrap: wrap;
